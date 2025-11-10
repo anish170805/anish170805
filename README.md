@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am known to MERN stack development and my ongoing project is based on it<br>I am also learning Data Science<br>while I also have interest in blockchain , so will get the touch of it too
+I'm a Computer Science student passionate about Data Science and Machine Learning. I focus on exploring data, building predictive models, and turning insights into practical solutions.
 
 
 ## 🌐 Socials:
